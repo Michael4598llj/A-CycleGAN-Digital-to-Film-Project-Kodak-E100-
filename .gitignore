@@ -1,0 +1,14 @@
+__pycache__/
+*.pyc
+
+dataset_e100_film/
+dataset_unsplash_raw/
+dataset_e100_ready/
+unsplash-research-dataset-lite-latest/
+final_dataset/
+chrome_temp/
+
+venv/
+.env
+
+.vscode/
