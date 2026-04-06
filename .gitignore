@@ -6,9 +6,16 @@ dataset_unsplash_raw/
 dataset_e100_ready/
 unsplash-research-dataset-lite-latest/
 final_dataset/
+final_results/
+new_photo_results/
+primary_results/
+test dataset/
 chrome_temp/
-
+report/
 venv/
-.env
+.venv
 
 .vscode/
+
+extract_pdf.py
+generate_report_assets.py
